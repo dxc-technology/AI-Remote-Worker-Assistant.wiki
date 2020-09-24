@@ -1,0 +1,2 @@
+# Design
+* The wireframe (Adobe) and prototype (HMTL) are in 2 different technologies. When we created the prototype, we had to translate the wireframe design into something that could be built using our HTML CSS templates. We need to provide the UX designer with the CSS templates, make sure that the wireframe is created using elements that match the template.
